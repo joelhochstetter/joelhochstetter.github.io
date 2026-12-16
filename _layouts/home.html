@@ -1,0 +1,41 @@
+---
+layout: default
+---
+<header class="hero">
+  <div class="wrap">
+    {% include navigation.html %}
+    <div class="hero-grid">
+      <div>
+        <h1>{{ page.heading }}</h1>
+        {% if page.subheading %}
+        <p class="subheading">{{ page.subheading }}</p>
+        {% endif %}
+        <div class="intro">{{ content }}</div>
+      </div>
+      <div class="photo">
+        {% if page.photo %}
+        <img src="{{ page.photo | relative_url }}" alt="{{ site.title }}">
+        {% else %}
+        PHOTO
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="wrap">
+      <h2 class="section-label">What I'm thinking about</h2>
+      <div class="topics">
+        {% for topic in page.topics %}
+        <a class="topic" href="{{ topic.url | relative_url }}">
+          <h3>{{ topic.title }}</h3>
+          <p>{{ topic.question }}</p>
+          <span>Read more →</span>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+</main>

@@ -1,0 +1,31 @@
+---
+---
+{% comment %}
+  Formats one entry of the publication list.
+
+  Co-first authors get an asterisk. They are marked in the .bib file by their
+  position in the author list, e.g. author+an = {1=cofirst; 2=cofirst}.
+  In the APA style each author's name ends with ".,", so splitting the
+  reference there gives one part per author, in order.
+{% endcomment %}
+{% assign reference_text = reference %}
+
+{% if entry["author+an"] %}
+  {% assign annotations = entry["author+an"] | split: "; " %}
+  {% assign reference_parts = reference | split: ".," %}
+  {% capture reference_text %}
+    {%- for part in reference_parts -%}
+      {%- assign annotation = forloop.index | append: "=cofirst" -%}
+      {{ part }}
+      {%- if annotations contains annotation -%}.*,{%- elsif forloop.last == false -%}.,{%- endif -%}
+    {%- endfor -%}
+  {% endcapture %}
+{% endif %}
+
+{% if entry.doi %}
+  {% assign doi_url = "https://doi.org/" | append: entry.doi %}
+  {% capture doi_link %}<a href="{{ doi_url }}">{{ doi_url }}</a>{% endcapture %}
+  {% assign reference_text = reference_text | replace: doi_url, doi_link %}
+{% endif %}
+
+{{ reference_text }}
