@@ -11,7 +11,7 @@ topics:
     question: How do stem cells make fate decisions between proliferation, differentiation, migration and loss in homeostasis, development and disease?
   - title: Physics
     url: /physics/
-    question: Are there emergent principles understanding the dynamics and patterning of multicellular systems?
+    question: Are there emergent principles underlying the dynamics and patterning of multicellular systems?
   - title: AI
     url: /ai/
     question: Can we automate the process of learning interpretable spatiotemporal dynamics models, or use these classes of models themselves to learn? 
