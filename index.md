@@ -8,7 +8,7 @@ photo: /assets/images/joel.jpg
 topics:
   - title: Biology
     url: /biology/
-    question: How do stem cells make fate decisions between division, proliferation, migration and loss in homeostasis, development and disease?
+    question: How do stem cells make fate decisions between proliferation, differentiation, migration and loss in homeostasis, development and disease?
   - title: Physics
     url: /physics/
     question: Are there emergent principles understanding the dynamics and patterning of multicellular systems?
