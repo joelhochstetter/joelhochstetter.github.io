@@ -14,7 +14,7 @@ In attempting to address this question with long-term intravital live-imaging of
 
 ![Skin homeostasis clone sizes and model](/assets/images/Engelman2024_skin_homeostasis.png)
 
-*From [Engelman et al., Nature (2026)](https://doi.org/10.1038/s41586-026-11159-2), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
+*From [Engelman\*, Hochstetter\*, Bauduin\* et al., Nature (2026)](https://doi.org/10.1038/s41586-026-11159-2), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
 
 
 ## How do cellular dynamics shift in regeneration?
@@ -28,5 +28,5 @@ This predicted tissue "fluidisation" was confirmed in the lab by my collaborator
 
 ![Graphical abstract of Rahul's paper](/assets/images/Sarate2024_wound_healing.png)
 
-*From [Sarate et al., Cell (2024)](https://doi.org/10.1016/j.cell.2024.07.031), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
+*From [Sarate\*, Hochstetter\*, et al., Cell (2024)](https://doi.org/10.1016/j.cell.2024.07.031), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
 
