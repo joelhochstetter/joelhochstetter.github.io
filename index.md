@@ -14,7 +14,7 @@ topics:
     question: Are there emergent principles underlying the dynamics and patterning of multicellular systems?
   - title: AI
     url: /ai/
-    question: Can we automate the process of learning interpretable spatiotemporal dynamics models, or dynamical models themselves to learn? 
+    question: Can we automate the process of learning interpretable spatiotemporal dynamics models, or dynamical models that themselves to learn? 
 ---
 
 I am passionate about combining ideas from physics, mathematics and computation to *learn the rules of dynamics and interactions* in multicellular systems with the ultimate goal of *prediction and control of single cell and collective behaviours*.
